@@ -1,1 +1,1 @@
-Welcome to the remax wiki!
+https://remaxjs.org
